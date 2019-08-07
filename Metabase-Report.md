@@ -51,12 +51,11 @@
 **Filters:**
 
 ## Baseline and Visit1 Analysis
-[Baseline and Visit 1 Analysis](https://reporting.openchs.org/question/458)
 
 **Criteria / Logic for data**
 
 **Title of Report in Metabase:** 
-
+[Baseline and Visit 1 Analysis](https://reporting.openchs.org/question/458)
 
 **Columns (along with logic for columns except the basic ones):**
 
