@@ -123,7 +123,7 @@ Subcenter: Filter the numbers by Subcenter
 **Columns (along with logic for columns except the basic ones):**
 
 |Indicator|Logic for Numbers|Logic for %|
-|:--------|-----|
+|:--------|:-----:|------:|
 |Total Women in Baseline|||
 |Total Women in Visit 1|||
 |Age group < 20|||
