@@ -182,4 +182,5 @@ Subcenter: Filter the numbers by Subcenter
 **Filters:**
 
 Block: The numbers and % can be seen per block applying the filter.
+
 PHC: The numbers and % can be seen per PHC applying the filter.
