@@ -84,24 +84,26 @@ The logic for each column is mentioned in the table below;
 
 |Column|Description|
 |:--------|-----|
-|Followup-Months||
-|Visit Expected||
-|Total Visit/FOllowup Done||
-|UPT Positive||
-|UPT Negative||
-|Loss to follow-up||
-|BMI Group <16.0||
-|BMI Group 16.01 - 18.49||
-|BMI Group 18.50 - 22.99||
-|BMI Group 23.00 - 24.99||
-|BMI Group 25.00 - 29.99||
-|BMI Group ≥ 30.00||
-|BMI Missing Data||
-|HB Group < 8||
-|HB Group 8 - 10.99||
-|HB Group 11 - 11.99||
-|HB Group ≥ 12||
-|HB Missing data||
+|Followup-Months|Name of Visit eg: Baseline, Visit 1, Visit 2, Visit 3 etc.|
+|Visit Expected|Count of women in Baseline - Total Number of UPT positive in visit (n-1)|
+|Total Visit/FOllowup Done|Total Number of women visited For visit 'n'|
+|UPT Positive|Count UPT positive as Yes in Visit 'n'|
+|UPT Negative|Count UPT positive as No in Visit 'n'|
+|Loss to follow-up|Visit 'n' expected - Total Number of visit 'n' completed|
+|BMI Group <16.0|Count BMI < 16.00 in Visit 'n'|
+|BMI Group 16.01 - 18.49|Count BMI  16.00 - 18.49  in visit 'n'|
+|BMI Group 18.50 - 22.99|Count BMI  18.50 - 22.99 in visit 'n'|
+|BMI Group 23.00 - 24.99|Count BMI  23.00 - 24.99 in visit 'n'|
+|BMI Group 25.00 - 29.99|Count BMI  25.00 - 29.99 in visit 'n'|
+|BMI Group ≥ 30.00|Count BMI  >= 30.00 in visit 'n' |
+|BMI Missing Data|count data where BMI is not mentioned for that visit i.e. visit 'n'|
+|HB Group < 8|Count HB< 8.00 in visit 'n'|
+|HB Group 8 - 10.99|Count HB  8.00 - 10.99  in visit 'n'|
+|HB Group 11 - 11.99|Count HB  11.00 - 11.99 in visit 'n'|
+|HB Group ≥ 12|Count HB  >=12 in visit 'n'|
+|HB Missing data|count data where HB is not mentioned in visit 'n'|
+
+* 'n' = number of visit.
 
 **Filters:**
 
