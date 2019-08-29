@@ -152,37 +152,37 @@ The logic for each indicator is mentioned in the table below;
 |Diabetes - Yes|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = Yes|(Count total number women with Diabetes Yes / Count of total enrolled women)*100|
 |Diabetes - No|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = NO|(Count total number women with Diabetes No / Count of total enrolled women)*100|
 |Diabetes - Missing Data|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = Don't Know|(Count total number women with Missing Diabetes data / Count of total enrolled women)*100|
-|Sickle cell anaemia - Yes|||
-|Sickle cell anaemia - No|||
-|Sickle cell anaemia - Missing data|||
-|HIV - Yes|||
-|HIV - No|||
-|HIV -Missing Data|||
-|VDRL - Yes|||
-|VDRL - No|||
-|VDRL - Missing Data|||
-|RTI/STI - Yes|||
-|RTI/STI - No|||
-|Missing Data|||
-|TSH - <5.00|||
-|TSH - 5.00-10.00|||
-|TSH - >10.00|||
-|Missing data (TSH)|||
-|Other illness - Yes|||
-|Other illness - No|||
-|Missing Data (Other illness)|||
-|Calorie intake - <50.00% RDA|||
-|Calorie intake - (50.00-59.99)% RDA|||
-|Calorie intake - (60.00-69.99)% RDA|||
-|Calorie intake - 70.00-100.00% RDA|||
-|Calorie intake - >100.00% RDA|||
-|Missing data (Calorie Intake)|||
-|Protein intake - <50.00% RDA|||
-|Protein intake - (50.00-59.99)% RDA|||
-|Protein intake - (60.00-69.99)% RDA|||
-|Protein intake - 7.00-100.00% RDA|||
-|Protein intake - >100.00% RDA|||
-|Missing data (Protein Intake)|||
+|Sickle cell anaemia - Yes|Count all the cases from Visit 1 where "Sickle cell anaemia- electrophoresis" = Positive|(Count total number women with Sickle Cell Anemia Yes / Count of total enrolled women)*100|
+|Sickle cell anaemia - No|Count all the cases from Visit 1 where "Sickle cell anaemia- electrophoresis" = Negative or "Sickle cell anemia = Positive or Negative"|(Count total number women with Sickle Cell Anemia No / Count of total enrolled women)*100|
+|Sickle cell anaemia - Missing data|Count all the cases from Visit 1 where "Sickle cell anaemia- electrophoresis" = Don't Know or "Sickle cell anemia = Don't Know" |(Count total number women with Missing Sickle Cell Anemia data / Count of total enrolled women)*100|
+|HIV - Yes|Count all the cases from Visit 1 where HIV = YES|(Count total number women with HIV Yes / Count of total enrolled women)*100|
+|HIV - No|Count all the cases from Visit 1 where HIV = NO|(Count total number women with HIV No / Count of total enrolled women)*100|
+|HIV -Missing Data|Count all the cases from Visit 1 where HIV = Don't Know|(Count total number women with Missing HIV data / Count of total enrolled women)*100|
+|VDRL - Yes|Count all the cases from visit 1 where "Venereal Disease Research Laboratory test (VDRL)" = YES|(Count total number women with VDRL Yes / Count of total enrolled women)*100|
+|VDRL - No|Count all the cases from visit 1 where "Venereal Disease Research Laboratory test (VDRL)" = NO|(Count total number women with VDRL No / Count of total enrolled women)*100|
+|VDRL - Missing Data|Count all the cases from visit 1 where "Venereal Disease Research Laboratory test (VDRL)" = Don't Know |(Count total number women with Missing VDRL data / Count of total enrolled women)*100|
+|RTI/STI - Yes|Count all the cases from Visit 1 where "RTI symptoms" = YES|(Count total number women with RTI/STI Yes / Count of total enrolled women)*100|
+|RTI/STI - No|Count all the cases from Visit 1 where "RTI symptoms" = NO|(Count total number women with RTI/STI No / Count of total enrolled women)*100|
+|Missing Data|Count all the cases from Visit 1 where "RTI symptoms" is not answered|(Count total number women with Missing RTI/STI data / Count of total enrolled women)*100|
+|TSH - <5.00|Count all the cases from Visit 1 where "Thyroid-stimulating hormone (TSH)" < 5.00|(Count total number women with TSH < 5.00 / Count of total enrolled women)*100|
+|TSH - 5.00-10.00|Count all the cases from Visit 1 where "Thyroid-stimulating hormone (TSH)" between 5.00 and 10.00|(Count total number women with TSH 5.00 - 10.00 / Count of total enrolled women)*100|
+|TSH - >10.00|Count all the cases from Visit 1 where "Thyroid-stimulating hormone (TSH)" > 10.00|(Count total number women with TSH > 10.00 / Count of total enrolled women)*100|
+|Missing data (TSH)|Count all the cases from Visit 1 where "Thyroid-stimulating hormone (TSH)" is not answered|(Count total number women with Missing TSH data / Count of total enrolled women)*100|
+|Other illness - Yes|Count all the cases from Visit 1 where "Any other illness" = YES|(Count Other illness Yes / Count of total enrolled women)*100|
+|Other illness - No|Count all the cases from Visit 1 where "Any other illness" = NO|(Count Other illness No / Count of total enrolled women)*100|
+|Missing Data (Other illness)|Count all the cases from Visit 1 where "Any other illness" is not answered|(Count Other illness Missing Data Other illness / Count of total enrolled women)*100|
+|Calorie intake - <50.00% RDA|Count all the cases from Baseline where Calorie % RDA < 50%|(Count total number women with Calorie intake < 50.00% / Count of total enrolled women)*100|
+|Calorie intake - (50.00-59.99)% RDA|Count all the cases from Baseline where Calorie % RDA  (50-59)%|(Count total number women with Calorie intake  50.00 - 59.99% / Count of total enrolled women)*100|
+|Calorie intake - (60.00-69.99)% RDA|Count all the cases from Baseline where Calorie % RDA  (60-69)%|(Count total number women with Calorie intake  60.00 - 69.99% / Count of total enrolled women)*100|
+|Calorie intake - 70.00-100.00% RDA|"Count all the cases from Baseline where Calorie % RDA between 70-100%|(Count total number women with Calorie intake  70.00 - 100.00% / Count of total enrolled women)*100|
+|Calorie intake - >100.00% RDA|Count all the cases from Baseline where Calorie % RDA > 100%|(Count total number women with Calorie intake  > 100.00% / Count of total enrolled women)*100|
+|Missing data (Calorie Intake)|Count all the cases from Baseline where Calorie % RDA is not answered|(Count total number women with missing Calorie intake  data / Count of total enrolled women)*100|
+|Protein intake - <50.00% RDA|Count all the cases from Baseline where Protein % RDA < 50%|(Count total number women with Protein intake  < 50.00 -% / Count of total enrolled women)*100|
+|Protein intake - (50.00-59.99)% RDA|Count all the cases from Baseline where Protein % RDA (50-59)%|(Count total number women with Protein intake  50.00 - 59.99% / Count of total enrolled women)*100|
+|Protein intake - (60.00-69.99)% RDA|Count all the cases from Baseline where Protein % RDA (60-69)%|(Count total number women with Protein intake  60.00 - 69.99% / Count of total enrolled women)*100|
+|Protein intake - 7.00-100.00% RDA|"Count all the cases from Baseline where Protein % RDA between 70-100%|(Count total number women with Protein intake  70.00 - 100.00% / Count of total enrolled women)*100|
+|Protein intake - >100.00% RDA|Count all the cases from Baseline where Protein % RDA > 100%|(Count total number women with Protein intake  > 100.00% / Count of total enrolled women)*100|
+|Missing data (Protein Intake)|Count all the cases from Baseline where Protein % RDA is not answered|(Count total number women with missing Protein intake  data / Count of total enrolled women)*100|
 
 **Filters:**
 
