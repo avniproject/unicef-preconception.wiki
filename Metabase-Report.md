@@ -47,24 +47,24 @@ The logic for each indicator is mentioned in the table below;
 |Live Birth with Birth weight 2500-3500 gm %|(count of birthweight 2500-3500 gm  / total number of cases with birth weight mentioned )*100|
 |Live Birth With Birth weight >3500 gm|Count if Birth weight is > 3500 gms|
 |Live Birth With Birth weight >3500 gm %|(count of birthweight >3500 gm  / total number of cases with birth weight mentioned )*100|
-|Live Birth with the length <45 cm||
-|Live Birth with the length <45 cm %||
-|Live Birth with length 45-50 cm||
-|Live Birth with length 45-50 cm %||
-|Live Birth with the length >50 cm||
-|Live Birth with the length >50 cm %||
-|Gestational Age <7 months||
-|Gestational Age <7 months %||
-|Gestational Age 7.00-7.99 months||
-|Gestational Age 7.00-7.99 months %||
-|Gestational Age (8.00-8.99 months)||
-|Gestational Age (8.00-8.99 months) %||
-|Gestational Age at term (9.00 - 9.99 months)||
-|Gestational Age at term (9.00 - 9.99 months) %||
-|Gestational Age post-term (>9.99 months)||
-|Gestational Age post-term (>9.99 months) %||
-|Conginital Anamolies in Live Birth||
-|Conginital Anamolies in Live Birth %||
+|Live Birth with the length <45 cm|Count if birth length is < 45 cms|
+|Live Birth with the length <45 cm %|(count of birth length <45 cms  / total number of cases with birth length mentioned )*100|
+|Live Birth with length 45-50 cm|Count if the birth length between 45-50 cms|
+|Live Birth with length 45-50 cm %|(count of birth length 45-50  cms  / total number of cases with birth length mentioned )*100|
+|Live Birth with the length >50 cm|Count if birth length > 50 cms|
+|Live Birth with the length >50 cm %|(count of birth length > 50  cms  / total number of cases with birth length mentioned )*100|
+|Gestational Age <7 months|Count if Gestational Age <7 Months|
+|Gestational Age <7 months %|(count of gestational < 7  month  / total number of cases with gestational age mentioned )*100|
+|Gestational Age 7.00-7.99 months|Count if gestational age is between 7.00-7.99 months|
+|Gestational Age 7.00-7.99 months %|(count of gestational 7.00-7.99 month  / total number of cases with gestational age mentioned )*100|
+|Gestational Age (8.00-8.99 months)|Count if gestational age is between 8.00-8.99 months|
+|Gestational Age (8.00-8.99 months) %|(count of gestational 8.00-8.99 month  / total number of cases with gestational age mentioned )*100|
+|Gestational Age at term (9.00 - 9.99 months)|Count if gestational age is between 9.00-9.99 months|
+|Gestational Age at term (9.00 - 9.99 months) %|(count of gestational 9.00 - 9.99 month  / total number of cases with gestational age mentioned )*100|
+|Gestational Age post-term (>9.99 months)|Count if gestational age is >9.99 months|
+|Gestational Age post-term (>9.99 months) %|(count of gestational > 9.99 month  / total number of cases with gestational age mentioned )*100|
+|Conginital Anamolies in Live Birth|Count Number of Outcome reported as live birth with Congenital Anomalies from Outcome visit encounter|
+|Conginital Anamolies in Live Birth %|(Count of Congenital Anomalies/ Count of Live birth)*100|
 
 **Filters:**
 
