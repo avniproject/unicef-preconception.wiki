@@ -143,12 +143,11 @@ The logic for each indicator is mentioned in the table below;
 |Negative Blood Group - Yes|Count all the cases from Visit 1 where Blood group of woman is negative|(Count total number women with Negative blood group Yes / Count of total enrolled women)*100|
 |Negative Blood Group - No|Count all the cases from Visit 1 where Blood group of woman is Positive|(Count total number women with Negative blood group No / Count of total enrolled women)*100|
 |Missing data (Blood Group)|Count all the cases from Visit 1 where Blood group is not answered|(Count total number women with Missing Negative blood data / Count of total enrolled women)*100|
-|Hypertension  - Yes|Count all the cases from Visit 1 where answer of "Is woman suffering from Hypertension? 
-(Diagnosed by MO)" = YES|(Count total number women with Hypertension Yes / Count of total enrolled women)*100|
-|Hypertension  - No|Count all the cases from Visit 1 where answer of "Is woman suffering from Hypertension? 
-(Diagnosed by MO)" = NO OR BP<120/80|(Count total number women with Hypertension No / Count of total enrolled women)*100|
-|Missing data|Count all the cases from Visit 1 where "Is woman suffering from Hypertension? 
-(Diagnosed by MO)" is not answered|(Count total number women with Missing Hypertension data / Count of total enrolled women)*100|
+|Hypertension  - Yes|Count all the cases from Visit 1 where answer of `Is woman suffering from Hypertension? 
+(Diagnosed by MO)` = YES|(Count total number women with Hypertension Yes / Count of total enrolled women)*100|
+|Hypertension  - No|Count all the cases from Visit 1 where answer of `Is woman suffering from Hypertension? (Diagnosed by MO)` = NO OR BP<120/80|(Count total number women with Hypertension No / Count of total enrolled women)*100|
+|Missing data|Count all the cases from Visit 1 where `Is woman suffering from Hypertension? 
+(Diagnosed by MO)` is not answered|(Count total number women with Missing Hypertension data / Count of total enrolled women)*100|
 |Diabetes - Yes|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = Yes|(Count total number women with Diabetes Yes / Count of total enrolled women)*100|
 |Diabetes - No|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = NO|(Count total number women with Diabetes No / Count of total enrolled women)*100|
 |Diabetes - Missing Data|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = Don't Know|(Count total number women with Missing Diabetes data / Count of total enrolled women)*100|
