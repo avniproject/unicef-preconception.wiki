@@ -19,34 +19,34 @@ The logic for each indicator is mentioned in the table below;
 
 |Indicators|Description|
 |:--------|-----|
-|Abortion Count||
-|Abortion %||
-|Spontaneous Abortions||
-|Spontaneous Abortions %||
-|Induced Abortions||
-|Induced Abortions %||
-|Still Birth||
-|Still Birth %||
-|Still birth with congenital anomalies||
-|Still birth with congenital anomalies %||
-|Still birth without congenital anomalies||
-|Still birth without congenital anomalies %||
-|Live Birth||
-|Live Birth %||
-|Neonatal Deaths||
-|Neonatal Deaths %||
-|Early Neonatal Death(0-6 days)||
-|Early Neonatal Death(0-6 days) %||
-|Late Neonatal Death(7-27 days)||
-|Late Neonatal Death(7-27 days) %||
-|Live Birth with Birth weight <2000 gms||
-|Live Birth with Birth weight <2000 gms %||
-|Live Birth with Birth weight 2000-2499 gm||
-|Live Birth with Birth weight 2000-2499 gm %||
-|Live Birth with Birth weight 2500-3500 gm||
-|Live Birth with Birth weight 2500-3500 gm %||
-|Live Birth With Birth weight >3500 gm||
-|Live Birth With Birth weight >3500 gm %||
+|Abortion Count|Count Number of Outcome reported as Abortion from Outcome visit encounter|
+|Abortion %|(count of abortion/Count of abortion +Still birth + Live birth)*100|
+|Spontaneous Abortions|Count Number of Outcome reported as Spontaneous Abortion in outcome visit encounter|
+|Spontaneous Abortions %|(count of Spontaneous abortion/Count of abortion)*100|
+|Induced Abortions|Count Number of Outcome reported as Induced Abortion in outcome visit encounter|
+|Induced Abortions %|(count of induced abortion/Count of abortion)*100|
+|Still Birth|Count Number of Outcome reported as StillBirth from Outcome visit encounter|
+|Still Birth %|(count of Stillbirth/Count of abortion +Still birth + Live birth)*100|
+|Still birth with congenital anomalies|Count Number of Outcome reported as StillBirth with Congenital Anomalies from Outcome visit encounter|
+|Still birth with congenital anomalies %|(count of Still Birth with congenital anomalies/Count of Stillbirth)*100|
+|Still birth without congenital anomalies|Count Number of Outcome reported as StillBirth without Congenital Anomalies from Outcome visit encounter|
+|Still birth without congenital anomalies %|(count of Still Birth without congenital anomalies/Count of Stillbirth)*100|
+|Live Birth|Count Number of Outcome reported as Abortion from Outcome visit encounter|
+|Live Birth %|(count of live birth/Count of abortion +Still birth + Live birth)*100|
+|Neonatal Deaths|Count Number of Outcome reported as Neonatal death from Outcome visit encounter|
+|Neonatal Deaths %|(count of neonatal death / Count of live birth )*100|
+|Early Neonatal Death(0-6 days)|Count Number of Outcome reported as early Neonatal from Outcome visit encounter|
+|Early Neonatal Death(0-6 days) %|(count of early neonatal death / Count of neonatal death)*100|
+|Late Neonatal Death(7-27 days)|Count Number of Outcome reported as late Neonatal from Outcome visit encounter|
+|Late Neonatal Death(7-27 days) %|(count of late neonatal death / Count of neonatal death )*100|
+|Live Birth with Birth weight <2000 gms|Count if Birth weight is <2000gms|
+|Live Birth with Birth weight <2000 gms %|(count of birthweight <2000 gm  / total number of cases with birth weight mentioned )*100|
+|Live Birth with Birth weight 2000-2499 gm|Count if birthweight is between 2000-2499 gms|
+|Live Birth with Birth weight 2000-2499 gm %|(count of birthweight 2000-2499 gm  / total number of cases with birth weight mentioned )*100|
+|Live Birth with Birth weight 2500-3500 gm|Count if birthweight is between 2500-3500 gms|
+|Live Birth with Birth weight 2500-3500 gm %|(count of birthweight 2500-3500 gm  / total number of cases with birth weight mentioned )*100|
+|Live Birth With Birth weight >3500 gm|Count if Birth weight is > 3500 gms|
+|Live Birth With Birth weight >3500 gm %|(count of birthweight >3500 gm  / total number of cases with birth weight mentioned )*100|
 |Live Birth with the length <45 cm||
 |Live Birth with the length <45 cm %||
 |Live Birth with length 45-50 cm||
