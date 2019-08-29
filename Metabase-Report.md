@@ -100,7 +100,7 @@ The logic for each column is mentioned in the table below;
 |HB Group < 8|Count HB< 8.00 in visit `n`|
 |HB Group 8 - 10.99|Count HB  8.00 - 10.99  in visit `n`|
 |HB Group 11 - 11.99|Count HB  11.00 - 11.99 in visit `n`|
-|HB Group ≥ 12|Count HB  >=12 in visit 'n'|
+|HB Group ≥ 12|Count HB  >=12 in visit `n`|
 |HB Missing data|count data where HB is not mentioned in visit `n`|
 
 * `n` = number of visit.
@@ -117,7 +117,7 @@ Subcenter: Filter the numbers by Subcenter
 
 **Criteria / Logic for data**
 
-
+The logic for each indicator is mentioned in the table below;
 
 **Title of Report in Metabase:** 
 [Baseline and Visit 1 Analysis](https://reporting.openchs.org/question/458)
@@ -126,29 +126,32 @@ Subcenter: Filter the numbers by Subcenter
 
 |Indicator|Logic for Numbers|Logic for %|
 |:--------|:-----:|------:|
-|Total Women in Baseline|||
-|Total Women in Visit 1|||
-|Age group < 20|||
-|Age group 20 - 24|||
-|Age group 25 - 29|||
-|Age group 30 - 34|||
-|Age group 35 - 39|||
-|Age group 40 - 45|||
-|Tobacco Consumption - Yes|||
-|Tobacco Consumption - No|||
-|Missing data (Tobacco Consumption)|||
-|Alcohol consumption - Yes|||
-|Alcohol consumption - No|||
-|Missing data (Alcohol Consumption)|||
-|Negative Blood Group - Yes|||
-|Negative Blood Group - No|||
-|Missing data (Blood Group)|||
-|Hypertension  - Yes|||
-|Hypertension  - No||
-|Missing data|||
-|Diabetes - Yes|||
-|Diabetes - No|||
-|Diabetes - Missing Data|||
+|Total Women in Baseline|Count total number of Baseline encounter|NA|
+|Total Women in Visit 1|Count total number of Visit encounter|(Count total number of women in visit 1 / Count total number of Baseline encounter)*100|
+|Age group < 20|Count total number of women less than age of 20 years from registration form|(Count age < 20  / Count of total number cases with age mentioned)*100|
+|Age group 20 - 24|Count total number of women with the age of 20-24 years from registration form|(Count age  20-24  / Count of total number cases with age mentioned)*100|
+|Age group 25 - 29|Count total number of women with the age of 25-29 years from registration form|(Count age  25-29  / Count of total number cases with age mentioned)*100|
+|Age group 30 - 34|Count total number of women with the age of 30-34 years from registration form|(Count age  30-34  / Count of total number cases with age mentioned)*100|
+|Age group 35 - 39|Count total number of women with the age of 35-39 years from registration form|(Count age  35-39  / Count of total number cases with age mentioned)*100|
+|Age group 40 - 45|Count total number of women with the age of 40-45 years from registration form|(Count age  40-45  / Count of total number cases with age mentioned)*100|
+|Tobacco Consumption - Yes|Count all the cases from Baseline where Tobacco Consumption = YES|(Count total number Tobacco consuption Yes / Count of total enrolled women)*100|
+|Tobacco Consumption - No|Count all the cases from Baseline where Tobacco Consumption = NO|(Count total number Tobacco consuption No / Count of total enrolled women)*100|
+|Missing data (Tobacco Consumption)|Count all the cases from Baseline where Tobacco Consumption is not answered|(Count total number Tobacco consuption missing entry / Count of total enrolled women)*100|
+|Alcohol consumption - Yes|Count all the cases from Baseline where Alcohol Consumption = YES|(Count total number Alcohol consuption Yes / Count of total enrolled women)*100|
+|Alcohol consumption - No|Count all the cases from Baseline where Alcohol Consumption = NO|(Count total number Alcohol consuption No / Count of total enrolled women)*100|
+|Missing data (Alcohol Consumption)|Count all the cases from Baseline where Alcohol Consumption is not answered|(Count total number Alcohol consuption missing entry / Count of total enrolled women)*100|
+|Negative Blood Group - Yes|Count all the cases from Visit 1 where Blood group of woman is negative|(Count total number women with Negative blood group Yes / Count of total enrolled women)*100|
+|Negative Blood Group - No|Count all the cases from Visit 1 where Blood group of woman is Positive|(Count total number women with Negative blood group No / Count of total enrolled women)*100|
+|Missing data (Blood Group)|Count all the cases from Visit 1 where Blood group is not answered|(Count total number women with Missing Negative blood data / Count of total enrolled women)*100|
+|Hypertension  - Yes|Count all the cases from Visit 1 where answer of "Is woman suffering from Hypertension? 
+(Diagnosed by MO)" = YES|(Count total number women with Hypertension Yes / Count of total enrolled women)*100|
+|Hypertension  - No|Count all the cases from Visit 1 where answer of "Is woman suffering from Hypertension? 
+(Diagnosed by MO)" = NO OR BP<120/80|(Count total number women with Hypertension No / Count of total enrolled women)*100|
+|Missing data|Count all the cases from Visit 1 where "Is woman suffering from Hypertension? 
+(Diagnosed by MO)" is not answered|(Count total number women with Missing Hypertension data / Count of total enrolled women)*100|
+|Diabetes - Yes|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = Yes|(Count total number women with Diabetes Yes / Count of total enrolled women)*100|
+|Diabetes - No|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = NO|(Count total number women with Diabetes No / Count of total enrolled women)*100|
+|Diabetes - Missing Data|Count all the cases from Visit 1 where "Blood Sugar Level (BSL)-Oral Glucose Tolerance  (OGT) Test" = Don't Know|(Count total number women with Missing Diabetes data / Count of total enrolled women)*100|
 |Sickle cell anaemia - Yes|||
 |Sickle cell anaemia - No|||
 |Sickle cell anaemia - Missing data|||
