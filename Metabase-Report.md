@@ -125,7 +125,7 @@ The logic for each indicator is mentioned in the table below;
 **Columns (along with logic for columns except the basic ones):**
 
 |Indicator|Logic for Numbers|Logic for %|
-|:--------|:-----:|------:|
+|:--------|:-----:|:------|
 |Total Women in Baseline|Count total number of Baseline encounter|NA|
 |Total Women in Visit 1|Count total number of Visit encounter|(Count total number of women in visit 1 / Count total number of Baseline encounter)*100|
 |Age group < 20|Count total number of women less than age of 20 years from registration form|(Count age < 20  / Count of total number cases with age mentioned)*100|
