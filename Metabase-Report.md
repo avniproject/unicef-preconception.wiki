@@ -6,11 +6,11 @@
 
 **3.** [Baseline and Visit 1 Analysis](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report/_edit#baseline-and-visit1-analysis)
 
-**4.** List of Pregnant women with EDD(Outcome not reported)
+**4.** [List of Pregnant women with EDD(Outcome not reported)](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#list-of-pregnant-women-with-eddoutcome-not-reported)
 
-**5.** Line list of women with Outcome- for followup
+**5.** [Line list of women with Outcome- for followup](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#line-list-of-women-with-outcome--for-followup)
 
-**6.** Line list of women with RTI/STI
+**6.** [Line list of women with RTI/STI](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#line-list-of-women-with-rtisti)
 
 ## Analysis of Pregnancy Outcome
 
@@ -195,6 +195,39 @@ PHC: The numbers and % can be seen per PHC applying the filter.
 
 ## List of Pregnant women with EDD(Outcome not reported)
 
+**Criteria / Logic for data**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|:------|
+
+**Filters:**
+
 ## Line list of women with Outcome- for followup
 
+**Criteria / Logic for data**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|:------|
+
+**Filters:**
+
 ## Line list of women with RTI/STI
+
+**Criteria / Logic for data**
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|:------|
+
+**Filters:**
