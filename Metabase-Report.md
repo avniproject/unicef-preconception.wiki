@@ -193,7 +193,7 @@ Block: The numbers and % can be seen per block applying the filter.
 
 PHC: The numbers and % can be seen per PHC applying the filter.
 
-**4.** List of Pregnant women with EDD(Outcome not reported)
+## List of Pregnant women with EDD(Outcome not reported)
 
 ## Line list of women with Outcome- for followup
 
