@@ -6,6 +6,12 @@
 
 **3.** [Baseline and Visit 1 Analysis](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report/_edit#baseline-and-visit1-analysis)
 
+**4.** List of Pregnant women with EDD(Outcome not reported)
+
+**5.** Line list of women with Outcome- for followup
+
+**6.** Line list of women with RTI/STI
+
 ## Analysis of Pregnancy Outcome
 
 **Criteria / Logic for data**
@@ -186,3 +192,9 @@ The logic for each indicator is mentioned in the table below;
 Block: The numbers and % can be seen per block applying the filter.
 
 PHC: The numbers and % can be seen per PHC applying the filter.
+
+**4.** List of Pregnant women with EDD(Outcome not reported)
+
+## Line list of women with Outcome- for followup
+
+## Line list of women with RTI/STI
