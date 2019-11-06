@@ -199,12 +199,28 @@ PHC: The numbers and % can be seen per PHC applying the filter.
 
 **Title of Report in Metabase:** 
 
+[List of Pregnant women with EDD(Outcome not reported)](https://reporting.openchs.org/question/569)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|:------|
+|Block||
+|PHC||
+|Subcenter||
+|Village||
+|Wadi/Vasti||
+|Name||
+|LMP||
+|EDD||
 
 **Filters:**
+
+Block:
+
+PHC:
+
+As of EDD Date:
 
 ## Line list of women with Outcome- for followup
 
@@ -212,12 +228,30 @@ PHC: The numbers and % can be seen per PHC applying the filter.
 
 **Title of Report in Metabase:** 
 
+[Line list of women with Outcome- for followup](https://reporting.openchs.org/question/568)
+
 **Columns (along with logic for columns except the basic ones):**
 
 |Column|Description|
 |:--------|:------|
+|Block||
+|PHC||
+|Subcenter||
+|Village||
+|Wadi/Vasti||
+|Name||
+|Age||
+|Date of Outcome||
 
 **Filters:**
+
+Block:
+
+PHC:
+
+Subcenter:
+
+Outcome Start date and Outcome End Date:
 
 ## Line list of women with RTI/STI
 
