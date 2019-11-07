@@ -195,7 +195,9 @@ PHC: The numbers and % can be seen per PHC applying the filter.
 
 ## List of Pregnant women with EDD(Outcome not reported)
 
-**Criteria / Logic for data**
+**Criteria / Logic for data:**
+
+This report shows the data/line list of Women with EDD in past and Outcome is not reported yet. This report provides a date filter on EDD. For eg: if User selects an EDD date `25-09-2019` then it will show the list of women with EDD before `25-09-2019` and Outcome is not reported.
 
 **Title of Report in Metabase:** 
 
@@ -205,26 +207,29 @@ PHC: The numbers and % can be seen per PHC applying the filter.
 
 |Column|Description|
 |:--------|:------|
-|Block||
-|PHC||
-|Subcenter||
-|Village||
-|Wadi/Vasti||
-|Name||
-|LMP||
-|EDD||
+|Block|Block of Woman|
+|PHC|PHC Area of Woman|
+|Subcenter|Subcenter of Woman|
+|Village|Village of Woman|
+|Wadi/Vasti|Wadi/Vasti of Woman|
+|Name|Name of Woman|
+|LMP|Last Menstrual Period date of woman|
+|EDD|Estimated date of delivery based on LMP|
 
 **Filters:**
 
-Block:
+Block: It filters all the women belongs to the selected block.
 
-PHC:
+PHC: It filters all the women belongs to the selected PHC.
 
-As of EDD Date:
+As of EDD Date: It filters all the women with EDD before the selected date and Outcome is not recorded for them.
 
 ## Line list of women with Outcome- for followup
 
 **Criteria / Logic for data**
+
+This report shows the line list of women with Outcome reported but followup is not done after 28 days of Outcome.
+This report is supposed to use for follow-up purpose. If the outcome is recorded and the followup questions are not answered in outcome visit then the name of woman will show up in the list.
 
 **Title of Report in Metabase:** 
 
@@ -234,24 +239,24 @@ As of EDD Date:
 
 |Column|Description|
 |:--------|:------|
-|Block||
-|PHC||
-|Subcenter||
-|Village||
-|Wadi/Vasti||
-|Name||
-|Age||
-|Date of Outcome||
+|Block|Block of woman|
+|PHC|PHC of woman|
+|Subcenter|Subcenter of woman|
+|Village|Village of woman|
+|Wadi/Vasti|Wadi/Vasti of woman|
+|Name|Name of Woman|
+|Age|Age of woman|
+|Date of Outcome|Date of pregnancy outcome recorded in outcome form|
 
 **Filters:**
 
-Block:
+Block: It filters all the women belongs to the selected Block.
 
-PHC:
+PHC: It filters all the women belongs to the selected PHC.
 
-Subcenter:
+Subcenter: It filters all the women belongs to the selected Subcenter.
 
-Outcome Start date and Outcome End Date:
+Outcome Start date and Outcome End Date: This filters the cases for that Outcome is between the selected date range.
 
 ## Line list of women with RTI/STI
 
