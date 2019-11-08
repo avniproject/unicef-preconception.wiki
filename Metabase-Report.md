@@ -25,6 +25,8 @@ The logic for each indicator is mentioned in the table below;
 
 |Indicators|Description|
 |:--------|-----|
+|Number of Pregnant Women||
+|Total Outcome Reported||
 |Abortion Count|Count Number of Outcome reported as Abortion from Outcome visit encounter|
 |Abortion %|(count of abortion/Count of abortion +Still birth + Live birth)*100|
 |Spontaneous Abortions|Count Number of Outcome reported as Spontaneous Abortion in outcome visit encounter|
