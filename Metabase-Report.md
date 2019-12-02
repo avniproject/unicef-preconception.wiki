@@ -12,6 +12,8 @@
 
 **6.** [Line list of women with RTI/STI Status](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#line-list-of-women-with-rtisti)
 
+**7.** Pregnant Woman Report 
+
 ## Analysis of Pregnancy Outcome
 
 **Criteria / Logic for data**
@@ -294,3 +296,5 @@ Start Date: Start date of the month from when the user wants to see the data
 End Date: End date of the month till when the user wants to see the data. 
 Whether Treatment taken: Whether treatment taken YES or NO.
 RTI Present: Whether RTI symptoms were present or not.
+
+## Pregnant Woman Report
