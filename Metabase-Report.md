@@ -298,3 +298,32 @@ Whether Treatment taken: Whether treatment taken YES or NO.
 RTI Present: Whether RTI symptoms were present or not.
 
 ## Pregnant Woman Report
+
+**Criteria / Logic for data**
+
+This shows the list of all the pregnant woman (consider exit cases also) that were pregnant at any time in the system. If the date filter is applied then show all the women that were pregnant in the selected time period.
+
+**Title of Report in Metabase:** 
+
+**Columns (along with logic for columns except the basic ones):**
+
+|Column|Description|
+|:--------|:------|
+|Block|Name of Block|
+|PHC|Name of PHC|
+|Subcenter|Name of Sub center|
+|Village|Name of Village|
+|Wadi|Name of Wadi|
+|Name|Name of Woman|
+|Age|Age of Pregnant Woman|
+|LMP|date of Last menstruation Period|
+|EDD|Estimated date of delivery|
+|Outcome Date|Outcome date if the outcome is recorded|
+|Exit Status|Whether the woman is still in the program or exited from the program.|
+
+**Filters:**
+
+Start date and End Date:
+Block 
+PHC
+Subcenter
