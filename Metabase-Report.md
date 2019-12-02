@@ -12,7 +12,7 @@
 
 **6.** [Line list of women with RTI/STI Status](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#line-list-of-women-with-rtisti)
 
-**7.** Pregnant Woman Report 
+**7.** [Pregnant Woman Report](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#pregnant-woman-report)
 
 ## Analysis of Pregnancy Outcome
 
@@ -290,11 +290,17 @@ Outcome Start date and Outcome End Date: This filters the cases for that Outcome
 **Filters:**
 
 Block: Filter by block name
+
 PHC: Filter by PHC name
+
 Subcenter: Filter by Subcenter name
+
 Start Date: Start date of the month from when the user wants to see the data
+
 End Date: End date of the month till when the user wants to see the data. 
+
 Whether Treatment taken: Whether treatment taken YES or NO.
+
 RTI Present: Whether RTI symptoms were present or not.
 
 ## Pregnant Woman Report
@@ -324,6 +330,9 @@ This shows the list of all the pregnant woman (consider exit cases also) that we
 **Filters:**
 
 Start date and End Date:
+
 Block 
+
 PHC
+
 Subcenter
