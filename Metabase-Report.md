@@ -78,7 +78,7 @@ The logic for each indicator is mentioned in the table below;
 
 Start and End Date: The data can be filtered between two selected date in the filter.
 
-#####NOTE: 
+##### NOTE: 
 
 - Total of Live Birth, Still Birth and Abortion might not match to Total Outcome reported. Because in the case of twins we are considering it as 2 LBs but one outcome reported.
 
