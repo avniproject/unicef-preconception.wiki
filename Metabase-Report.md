@@ -10,7 +10,7 @@
 
 **5.** [Line list of women with Outcome- for followup](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#line-list-of-women-with-outcome--for-followup)
 
-**6.** [Line list of women with RTI/STI](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#line-list-of-women-with-rtisti)
+**6.** [Line list of women with RTI/STI Status](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#line-list-of-women-with-rtisti)
 
 ## Analysis of Pregnancy Outcome
 
@@ -274,5 +274,23 @@ Outcome Start date and Outcome End Date: This filters the cases for that Outcome
 
 |Column|Description|
 |:--------|:------|
+|Block|Name of Block|
+|PHC|Name of PHC|
+|Subcenter|Name of Subcenter|
+|Village|Name of Village|
+|Wadi|Name of Wadi|
+|Name|Name of Woman|
+|RTI|Whether RTI was reported in the last monthly monitoring visit|
+|Whether Treatment taken|If the treatment was taken for the RTI sysmptoms|
+|Last Monthly Monitoring Date|Date of last monthly monitoring visit when the RTI is reported|
+|Exit Status|Whether the woman is still in the program or exited from the program.|
 
 **Filters:**
+
+Block: Filter by block name
+PHC: Filter by PHC name
+Subcenter: Filter by Subcenter name
+Start Date: Start date of the month from when the user wants to see the data
+End Date: End date of the month till when the user wants to see the data. 
+Whether Treatment taken: Whether treatment taken YES or NO.
+RTI Present: Whether RTI symptoms were present or not.
