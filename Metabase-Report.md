@@ -4,7 +4,7 @@
 
 **2.** [Analysis of Monthly Monitoring](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#analysis-of-monthly-monitoring)
 
-**3.** [Baseline and Visit 1 Analysis](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report/_edit#baseline-and-visit1-analysis)
+**3.** [Baseline and Visit 1 Analysis](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report/#baseline-and-visit1-analysis)
 
 **4.** [List of Pregnant women with EDD(Outcome not reported)](https://github.com/OpenCHS/unicef-preconception/wiki/Metabase-Report#list-of-pregnant-women-with-eddoutcome-not-reported)
 
