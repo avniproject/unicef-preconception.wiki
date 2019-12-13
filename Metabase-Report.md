@@ -77,7 +77,7 @@ The logic for each indicator is mentioned in the table below;
 
 **Filters:**
 
-Start and End Date: The data can be filtered between two selected date in the filter.
+Start and End Date: The data can be filtered between two selected date in the filter. (This filter is mandatory to get the data)
 
 ##### NOTE: 
 
