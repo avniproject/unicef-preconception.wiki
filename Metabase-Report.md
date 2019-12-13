@@ -124,7 +124,9 @@ Block: Filter the numbers by Block
 
 PHC: FIlter the numbers by PHC
 
-Subcenter: Filter the numbers by Subcenter
+Subcenter: Filter the numbers by Sub center
+
+**Line List Link:** There are links provided for each indicator. when user click on that link it takes the user to the line list of that indicator.
 
 ## Baseline and Visit1 Analysis
 
@@ -199,6 +201,8 @@ The logic for each indicator is mentioned in the table below;
 Block: The numbers and % can be seen per block applying the filter.
 
 PHC: The numbers and % can be seen per PHC applying the filter.
+
+**Line List Link:** There are links provided for each indicator. when user click on that link it takes the user to the line list of that indicator.
 
 ## List of Pregnant women with EDD(Outcome not reported)
 
