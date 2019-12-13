@@ -27,8 +27,7 @@ The logic for each indicator is mentioned in the table below;
 
 |Indicators|Description|
 |:--------|-----|
-|Number of Pregnant Women||
-|Total Outcome Reported||
+|Total Outcome Reported|Total Outcome reported in the system in a selected time range|
 |Abortion Count|Count Number of Outcome reported as Abortion from Outcome visit encounter|
 |Abortion %|(count of abortion/Count of abortion +Still birth + Live birth)*100|
 |Spontaneous Abortions|Count Number of Outcome reported as Spontaneous Abortion in outcome visit encounter|
@@ -99,7 +98,7 @@ The logic for each column is mentioned in the table below;
 |Column|Description|
 |:--------|-----|
 |Followup-Months|Name of Visit eg: Baseline, Visit 1, Visit 2, Visit 3 etc.|
-|Visit Expected|Count of women in Baseline - Total Number of UPT positive in visit `(n-1)`|
+|Visit Expected|Total women expected for visit `(n-1)` - Total Number of UPT positive in visit `(n-1)`|
 |Total Visit/FOllowup Done|Total Number of women visited For visit `n`|
 |UPT Positive|Count UPT positive as Yes in Visit `n`|
 |UPT Negative|Count UPT positive as No in Visit `n`|
