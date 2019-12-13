@@ -328,10 +328,10 @@ This shows the list of all the pregnant woman (consider exit cases also) that we
 
 **Filters:**
 
-Start date and End Date:
+Start date and End Date: 
 
-Block 
+Block: Filter by block name
 
-PHC
+PHC: Filter by PHC name
 
-Subcenter
+Subcenter: Filter by Subcenter name
