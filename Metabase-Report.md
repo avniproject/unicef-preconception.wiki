@@ -338,4 +338,4 @@ PHC: Filter by PHC name
 
 Subcenter: Filter by Subcenter name
 
-Outcome Date: Date of outcome for the pregnant women.
+Outcome Date: Date of outcome for pregnant women.
