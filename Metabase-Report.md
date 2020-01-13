@@ -310,7 +310,7 @@ RTI Present: Whether RTI symptoms were present or not.
 
 **Criteria / Logic for data**
 
-This shows the list of all the pregnant woman (consider exit cases also) that were pregnant at any time in the system. If the date filter is applied then show all the women that were pregnant in the selected time period.
+This shows the list of all the pregnant woman (consider exit cases also) that were pregnant at any time in the system. If the filter is applied on Outcome date then show all the women that were pregnant before that date i.e. shows all the cases where the outcome is captured before the filtered date.
 
 **Title of Report in Metabase:** 
 
@@ -331,11 +331,11 @@ This shows the list of all the pregnant woman (consider exit cases also) that we
 |Exit Status|Whether the woman is still in the program or exited from the program.|
 
 **Filters:**
-
-Start date and End Date: 
-
+ 
 Block: Filter by block name
 
 PHC: Filter by PHC name
 
 Subcenter: Filter by Subcenter name
+
+Outcome Date: Date of outcome for the pregnant women.
